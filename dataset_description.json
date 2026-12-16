@@ -39,10 +39,12 @@
   "SourceDatasets": [
     {
       "DOI": "10.21203/rs.3.rs-9347306/v1",
-      "URL": "https://doi.org/10.5281/zenodo.20848097"
+      "URL": "https://doi.org/10.5281/zenodo.20848097",
+      "Version": "1"
     },
     {
-      "DOI": "doi:10.5281/zenodo.20848097"
+      "DOI": "10.5281/zenodo.20848097",
+      "Version": "1"
     }
   ],
   "PublicationYear": 2026,
