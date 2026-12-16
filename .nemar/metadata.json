@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Schrag2026Pediatric: pediatric SSVEP-BCI dataset in children and adolescents",
-  "description": "A pediatric steady-state visual evoked potential (SSVEP) brain-computer interface dataset from 47 healthy, BCI-naive children and adolescents aged 5-18. Participants completed a stimulus personalization and comfort-rating procedure, then played an online four-target SSVEP-controlled game with both a personalized and a standard high-contrast stimulus. EEG was recorded from 16 channels at 256 Hz, with fbCCA classifier outputs used for online control. Note that only 12 trials per game session are ground-truth target events; the labels of the remaining trials are fbCCA classifier outputs rather than ground truth.",
-  "methods_description": "EEG was recorded with a g.tec g.USBamp and g.GAMMAcap (16 active Ag/AgCl wet electrodes, 256 Hz, earlobe reference, Fpz ground). Each participant first completed a personalization stage of 12 stimuli at 10 Hz (5 s on, 5 s baseline, pairwise comfort ratings). Each then played an online 4-target SSVEP game twice, once with a personal stimulus and once with a standard stimulus, using targets at 6.25, 10, 11.11 and 14.28 Hz. Stimuli were presented with Unity3D and BCI-Essentials, and fbCCA was used for classification.",
+  "description": "An open-access EEG dataset of steady-state visual evoked potential (SSVEP) brain-computer interface (BCI) use in 47 children and adolescents aged 5-18 years. Each participant completed a stimulus personalization and comfort-rating procedure, then played an online four-target SSVEP-controlled navigation game with both a personalized stimulus and a standard high-contrast stimulus. Of the game trials, only 12 per session are ground-truth target events; the remaining trial labels are fbCCA classifier outputs rather than ground truth. The recordings support research on pediatric BCI design, stimulus personalization, and SSVEP decoding in developing populations.",
+  "methods_description": "EEG was recorded at 256 Hz from 16 active wet Ag/AgCl electrodes (g.tec g.GAMMAsys, g.USBamp, g.GAMMAcap) positioned according to the 10-20 system, with an earlobe reference and Fpz ground. Stimuli were presented in a Unity3D/BCI-Essentials game with four flickering targets at 6.25, 10, 11.11 and 14.28 Hz, and online classification used filter-bank CCA. Each participant completed two runs of one session, one with a personalized stimulus and one with a standard stimulus.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -25,29 +25,22 @@
       "term": "EEG"
     },
     {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
-    },
-    {
-      "term": "Evoked Potentials, Visual",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005074"
-    },
-    {
       "term": "SSVEP"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "BCI"
     },
     {
       "term": "pediatric"
     },
     {
+      "term": "children and adolescents"
+    },
+    {
       "term": "stimulus personalization"
-    },
-    {
-      "term": "children"
-    },
-    {
-      "term": "adolescents"
     },
     {
       "term": "comfort"
@@ -101,6 +94,7 @@
   "formats": [
     ".csv",
     ".edf",
+    ".html",
     ".json",
     ".md",
     ".mp4",
@@ -109,5 +103,5 @@
     ".yaml",
     ".yml"
   ],
-  "source_hash": "bf8425dfd35d28d7e626b345fe8072917baa7e9ce153073e98676fcf7d964047"
+  "source_hash": "2ebd1a2aecdbec1d8e76c29540dd9ba57995a85a0533256dbe790bbb96bb4aae"
 }
