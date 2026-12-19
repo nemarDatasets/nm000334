@@ -24,7 +24,7 @@
 	},
 	"Description": "Event annotations for ssvep task (10, 11.11, 14.28, 6.25).",
 	"StimulusPresentation": {
-		"SoftwareName": "Unity3D + BCI-Essentials",
+		"SoftwareName": "Unity3D + BCI-Essentials + Lab Streaming Layer (LSL)",
 		"StimulusType": "flickering visual targets (4-target game)",
 		"StimulusModalities": [
 			"visual"
