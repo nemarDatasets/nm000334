@@ -155,3 +155,7 @@ https://github.com/NeuroTechX/moabb
 ## Version 1.1.0 (2026-12-19)
 
 Rebuilt BIDS recordings in lossless IEEE-754 float32 BrainVision (`.vhdr`/`.vmrk`/`.eeg`) format using MOABB develop (`ffc83b78`): Rebuilds all 76 game EEG recordings losslessly as IEEE-754 float32 BrainVision without 1-second EDF/BDF record padding using the current MOABB exporter, stored via git-annex on nemar-s3. Existing `sourcedata/` files and `participants.tsv` entries are preserved; prior v1.0.0 `*_scans.tsv` tables are archived under `sourcedata/scans-1.0.0/`.
+
+## Version 1.2.0 (2026-12-20)
+
+Rebuilt BIDS recordings in lossless IEEE-754 float32 BrainVision (`.vhdr`/`.vmrk`/`.eeg`) format using MOABB develop (`11005f45`): Exported all 47 subjects including personalization runs alongside standard and personal game runs in lossless float32 BrainVision format. Existing `sourcedata/` files and `participants.tsv` entries are preserved; prior v1.1.0 `*_scans.tsv` tables are archived under `sourcedata/scans-1.1.0/`.
