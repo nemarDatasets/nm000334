@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Schrag2026Pediatric: pediatric SSVEP-BCI dataset in children and adolescents",
-  "description": "A pediatric steady-state visual evoked potential (SSVEP) brain-computer interface dataset recorded from 47 healthy, BCI-naive children and adolescents aged 5-18 years. Participants completed a stimulus personalization and comfort-rating procedure, then played an online 4-target SSVEP-controlled navigation game with both personalized and standard high-contrast stimuli. The 16-channel EEG recordings support research on developmentally appropriate BCI design.",
-  "methods_description": "EEG was recorded at 256 Hz from 16 wet Ag/AgCl active electrodes (g.tec g.GAMMAsys, g.USBamp, g.GAMMAcap) with an earlobe reference and Fpz ground. Each participant first completed a personalization phase with 12 stimuli at 10 Hz and pairwise comfort ratings, then played an online 4-target SSVEP game twice, once with a personal stimulus and once with a standard stimulus. The target frequencies were 6.25, 10, 11.11 and 14.28 Hz, and filter-bank CCA was used for classification. The game was built with Unity3D and BCI-Essentials.",
+  "description": "A pediatric steady-state visual evoked potential (SSVEP) brain-computer interface dataset recorded from 47 healthy children and adolescents aged 5-18 years. Each participant completed a stimulus personalization and comfort-rating pipeline, then played an online four-target SSVEP-controlled navigation game with both personalized and standard high-contrast stimuli. EEG was recorded from 16 channels at 256 Hz.",
+  "methods_description": "EEG was recorded with a g.tec g.USBamp and g.GAMMAsys active wet Ag/AgCl electrodes (16 channels, 10-20 montage, earlobe reference, Fpz ground) at 256 Hz. Participants first completed a personalization phase with 12 stimuli at 10 Hz and pairwise comfort ratings. They then played an online four-target SSVEP game (6.25, 10, 11.11, and 14.28 Hz targets) twice, once with a personal stimulus and once with a standard stimulus. Stimuli were delivered with Unity3D and BCI-Essentials, and the online classification used filter-bank CCA.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -34,16 +34,10 @@
       "term": "pediatric"
     },
     {
-      "term": "adolescents"
+      "term": "children and adolescents"
     },
     {
       "term": "stimulus personalization"
-    },
-    {
-      "term": "children"
-    },
-    {
-      "term": "comfort"
     }
   ],
   "related_identifiers": [
@@ -89,7 +83,7 @@
     "eeg"
   ],
   "sizes": [
-    "2.23 GB (678 files)"
+    "2.80 GB (772 files)"
   ],
   "formats": [
     ".csv",
@@ -105,5 +99,5 @@
     ".yaml",
     ".yml"
   ],
-  "source_hash": "81f6e13dbca89a0c0baa8ef42a354b7131b823a30c9e9da02fc061274e74faec"
+  "source_hash": "2030ba0685798202a82ea5a9fc1c3c45fd75a362157f8f21ba52e1c6f165985c"
 }
